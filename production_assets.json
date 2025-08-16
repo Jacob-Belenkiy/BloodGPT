@@ -1,0 +1,32 @@
+{
+    "final_model_features": [
+        "age",
+        "sex",
+        "WBC",
+        "NEUTn",
+        "LYMn",
+        "RBC",
+        "HGB",
+        "HCT",
+        "MCV",
+        "MCH",
+        "MCHC",
+        "RDW",
+        "PLT",
+        "MPV",
+        "Reticulocyte_percent",
+        "LDH",
+        "Bilirubin",
+        "Creatinine",
+        "PCT",
+        "CRP",
+        "ESR",
+        "Rheumatoid_factor"
+    ],
+    "label_mapping": {
+        "Healthy": 0,
+        "Aplastic_Anemia": 1,
+        "Myelodysplastic_Syndrome": 2,
+        "Other": 3
+    }
+}

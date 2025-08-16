@@ -1,0 +1,15 @@
+streamlit==1.36.0
+
+# Data handling and numerical operations
+pandas==2.2.2
+numpy==2.0.2
+
+# Machine Learning Models, Explainability, and Helpers
+catboost==1.2.8
+scikit-learn==1.6.1
+mapie==1.0.1
+shap==0.48.0
+
+
+# Google Generative AI Client for the LLM
+google-genai
